@@ -3,6 +3,7 @@ Roomie es una aplicación web para organizar la convivencia en un apartamento co
 ## Páginas
 
 - [[Historias de usuario|Historias-de-usuario]]: las historias de las diez funcionalidades, con sus ajustes respecto al pitch, criterios de aceptación y pruebas.
+- [Diseño en Figma](https://laud-stem-81553627.figma.site/): prototipo navegable de la aplicación.
 
 ## Funcionalidades
 
