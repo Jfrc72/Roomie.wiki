@@ -1,21 +1,16 @@
-Roomie es una aplicación web para organizar la convivencia en un apartamento compartido: gastos, tareas, compras, reservas, mantenimiento, votaciones y acuerdos, con avisos y recordatorios para cada integrante.
+# Roomie
 
-## Páginas
+Organizamos la convivencia en un apartamento: tareas, gastos, compras, reservas, mantenimiento, votaciones y acuerdos.
 
-- [[Historias de usuario|Historias-de-usuario]]: las historias de las diez funcionalidades, con sus ajustes respecto al pitch, criterios de aceptación y pruebas.
-- [Diseño en Figma](https://laud-stem-81553627.figma.site/): prototipo navegable de la aplicación.
+El listado revisado tiene **10 funcionalidades y 39 historias**. Cada historia incluye responsable, prioridad, estimación, estado, criterios, pruebas y mockups de escritorio y móvil.
 
-## Funcionalidades
+- [Historias de usuario](https://github.com/Jfrc72/Roomie/wiki/Historias-de-usuario)
+- [Diseno](https://github.com/Jfrc72/Roomie/wiki/Diseno)
+- [Pruebas](https://github.com/Jfrc72/Roomie/wiki/Pruebas)
+- [API](https://github.com/Jfrc72/Roomie/wiki/API)
+- [Base de datos](https://github.com/Jfrc72/Roomie/wiki/Base-de-datos)
+- [Despliegue](https://github.com/Jfrc72/Roomie/wiki/Despliegue)
+- [Trabajo en equipo](https://github.com/Jfrc72/Roomie/wiki/Trabajo-en-equipo)
+- [Correcciones ciclo 1](https://github.com/Jfrc72/Roomie/wiki/Correcciones-ciclo-1)
 
-1. Gestión del apartamento
-2. Gestión de gastos
-3. Gestión de tareas
-4. Lista de compras
-5. Reserva de espacios y recursos
-6. Tickets de mantenimiento
-7. Notificaciones y recordatorios
-8. Votaciones y decisiones grupales
-9. Reglamento y acuerdos del hogar
-10. Cuentas, sesión y perfil
-
-El código, la instalación y las justificaciones técnicas están en el [README](https://github.com/Jfrc72/Roomie#readme). La versión de las historias que acompaña al código está en [`docs/HISTORIAS.md`](https://github.com/Jfrc72/Roomie/blob/main/docs/HISTORIAS.md).
+La instalación está en el [README](https://github.com/Jfrc72/Roomie#readme) y los resultados automáticos en [Actions](https://github.com/Jfrc72/Roomie/actions/workflows/pruebas.yml).
