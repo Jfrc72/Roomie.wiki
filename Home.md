@@ -2,6 +2,15 @@
 
 Organizamos la convivencia en un apartamento: tareas, gastos, compras, reservas, mantenimiento, votaciones y acuerdos.
 
+## Ciclo 2
+
+- [Avance y reparto de trabajo](https://github.com/Jfrc72/Roomie/wiki/Ciclo-2)
+- [API, base de datos y Docker](https://github.com/Jfrc72/Roomie/wiki/Ciclo-2-API-y-Docker)
+- [Pruebas del ciclo 2](https://github.com/Jfrc72/Roomie/wiki/Ciclo-2-Pruebas)
+- [Retrospectivas](https://github.com/Jfrc72/Roomie/wiki/Ciclo-2-Retrospectivas)
+
+## Ciclo 1
+
 El listado revisado tiene **10 funcionalidades y 39 historias**. Cada historia incluye responsable, prioridad, estimación, estado, criterios, pruebas y mockups de escritorio y móvil.
 
 - [Historias de usuario](https://github.com/Jfrc72/Roomie/wiki/Historias-de-usuario)
