@@ -1,16 +1,24 @@
 # Configuración adicional
 
-Los pasos para iniciar en local o con Docker están en el [README](../README.md).
+Los pasos para iniciar en local o con Docker están en el [README](https://github.com/Jfrc72/Roomie/blob/main/README.md).
 
 ## Base de datos y Docker
 
 `npm run dev` inicia una base local en el puerto 54329 y guarda los datos en `.roomie-data/postgres`. Docker usa otra base, guardada en su propio volumen.
 
-En Docker, `db` inicia PostgreSQL, `migrate` aplica los cambios de las tablas, `web` inicia la aplicación y `worker` revisa recordatorios y votaciones cada 15 segundos.
+En Docker, `db` inicia PostgreSQL, `migrate` aplica los cambios de las tablas, `api` inicia NestJS, `web` inicia las pantallas y `worker` revisa recordatorios y votaciones cada 15 segundos. La API usa el puerto interno 3001 y solo se accede a ella desde `web`.
 
-El equipo dejó registrada una prueba de Docker en Windows. Falta volver a comprobar la versión final antes de presentar. En la última revisión local no se pudo ejecutar Docker porque no estaba instalado.
+Se comprobó el arranque completo con Docker y Node.js 22. Las migraciones terminaron correctamente y pasaron las pruebas de integración, Postman y navegador contra esos contenedores.
 
 Para usar una base externa con `npm run dev`, cambiar `LOCAL_DATABASE=false` y poner su dirección en `DATABASE_URL`. Para publicar la aplicación también hace falta configurar HTTPS y poner la dirección final en `APP_URL`.
+
+## Asistente con IA
+
+1. Crear una clave en la consola de Anthropic (platform.claude.com) y guardarla en `ANTHROPIC_API_KEY` dentro de `.env`.
+2. Opcional: cambiar el modelo con `ANTHROPIC_MODEL`. Por defecto es `claude-opus-5-5`.
+3. Reiniciar la aplicación. Con Docker basta `docker compose up -d`, porque `api` lee `.env` al iniciar.
+
+En Acuerdos, la etiqueta del asistente pasa de «IA simulada» a «IA con Claude». Para volver al asistente simulado, dejar la variable vacía y reiniciar. Cada consulta tiene costo; la API limita a 10 consultas cada 10 minutos por persona y solo permite consultar a los administradores.
 
 ## Correo
 

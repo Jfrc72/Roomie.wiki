@@ -13,7 +13,7 @@ Cada historia incluye responsable, prioridad, estimación, estado, criterios, mo
 | Reservas | 4 | Tomás |
 | Mantenimiento | 3 | Miguel |
 | Notificaciones | 3 | Juan |
-| Votaciones | 5 | Tomás |
+| Votaciones | 5 | Miguel |
 | Acuerdos | 5 | Tomás |
 | Cuentas y perfil | 3 | Juan |
 | **Total** | **39** | **3 integrantes** |
@@ -22,11 +22,13 @@ Cada historia incluye responsable, prioridad, estimación, estado, criterios, mo
 
 ### HU1.1 Crear y editar el apartamento
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=45-152) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-582).
 
 **Pruebas:** 3 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx).
+
+**Pruebas de NestJS:** [homes.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/homes.service.spec.ts).
 
 Como persona registrada quiero crear un apartamento y editar su información para tener un espacio compartido con mis roommates.
 
@@ -39,11 +41,13 @@ Como persona registrada quiero crear un apartamento y editar su información par
 
 ### HU1.2 Invitar roommates
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=45-185) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-615).
 
 **Pruebas:** 9 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx), [reglas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reglas.test.ts).
+
+**Pruebas de NestJS:** [invitations.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/invitations.service.spec.ts), [homes.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/homes.rules.spec.ts).
 
 Como administrador quiero invitar a mis roommates con un enlace para que se unan al apartamento.
 
@@ -55,11 +59,13 @@ Como administrador quiero invitar a mis roommates con un enlace para que se unan
 
 ### HU1.3 Retirar integrantes
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=45-170) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-600).
 
 **Pruebas:** 4 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx), [reglas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reglas.test.ts).
+
+**Pruebas de NestJS:** [memberships.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/memberships.service.spec.ts).
 
 Como administrador quiero retirar a un integrante para que deje de tener acceso al apartamento.
 
@@ -71,11 +77,13 @@ Como administrador quiero retirar a un integrante para que deje de tener acceso 
 
 ### HU1.4 Administrar permisos
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=45-170) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-600).
 
 **Pruebas:** 3 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx), [reglas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reglas.test.ts).
+
+**Pruebas de NestJS:** [home-access.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/home-access.service.spec.ts), [memberships.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/memberships.service.spec.ts).
 
 Como administrador quiero cambiar el rol de los integrantes para compartir la administración del hogar.
 
@@ -89,11 +97,13 @@ Como administrador quiero cambiar el rol de los integrantes para compartir la ad
 
 ### HU2.1 Registrar un gasto con división exacta
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-138) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-670).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 7 unitarias en [expenses.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [expenses.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.rules.spec.ts), [expenses.dto.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.dto.spec.ts), [expenses.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como integrante quiero registrar un gasto y dividirlo entre los participantes para saber cuánto le corresponde a cada uno.
 
@@ -105,11 +115,13 @@ Como integrante quiero registrar un gasto y dividirlo entre los participantes pa
 
 ### HU2.2 Ver el resumen y los saldos
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-166) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-698).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 10 unitarias en [expenses.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [expenses.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.rules.spec.ts), [expenses.dto.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.dto.spec.ts), [expenses.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como integrante quiero ver cuánto se gastó, cuánto debo y cuánto me deben para saber quién debe dinero.
 
@@ -121,11 +133,13 @@ Como integrante quiero ver cuánto se gastó, cuánto debo y cuánto me deben pa
 
 ### HU2.3 Editar y eliminar gastos
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-121) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-653).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 10 unitarias en [expenses.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [expenses.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.rules.spec.ts), [expenses.dto.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.dto.spec.ts), [expenses.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/expenses.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como integrante quiero corregir o eliminar un gasto para mantener el historial correcto.
 
@@ -139,11 +153,11 @@ Como integrante quiero corregir o eliminar un gasto para mantener el historial c
 
 ### HU3.1 Crear tarea
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-247) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-743).
 
-**Pruebas:** 3 unitarias en [tareas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas-api.test.ts).
+**Pruebas:** 3 unitarias en [tasks.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/tasks.service.spec.ts).
 
 Como integrante del hogar quiero crear una tarea con título, descripción, prioridad y fecha límite para que todos sepan qué hay que hacer.
 
@@ -155,11 +169,11 @@ Como integrante del hogar quiero crear una tarea con título, descripción, prio
 
 ### HU3.2 Asignar responsable
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-261) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-757).
 
-**Pruebas:** 3 unitarias en [tareas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas-api.test.ts).
+**Pruebas:** 4 unitarias en [tasks.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/tasks.service.spec.ts).
 
 Como integrante quiero asignar una tarea a un roommate para que quede claro quién se encarga.
 
@@ -171,11 +185,11 @@ Como integrante quiero asignar una tarea a un roommate para que quede claro qui�
 
 ### HU3.3 Fecha límite y recordatorio
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-247) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-743).
 
-**Pruebas:** 3 unitarias en [tareas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas-api.test.ts), [tareas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas.test.ts).
+**Pruebas:** 6 unitarias en [tasks.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/tasks.service.spec.ts), [tasks.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/tasks.rules.spec.ts), [tareas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas.test.ts).
 
 Como responsable quiero recibir un recordatorio antes de la fecha límite para no olvidar la tarea.
 
@@ -187,11 +201,11 @@ Como responsable quiero recibir un recordatorio antes de la fecha límite para n
 
 ### HU3.4 Cambiar estado
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-228) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-724).
 
-**Pruebas:** 3 unitarias en [tareas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas-api.test.ts), [tareas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas.test.ts).
+**Pruebas:** 7 unitarias en [tasks.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/tasks.service.spec.ts), [tasks.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/tasks.rules.spec.ts), [tareas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas.test.ts).
 
 Como integrante quiero mover una tarea entre Pendiente, En progreso y Completada con botones para mostrar su avance sin arrastrar.
 
@@ -203,11 +217,11 @@ Como integrante quiero mover una tarea entre Pendiente, En progreso y Completada
 
 ### HU3.5 Historial de cumplimiento
 
-**Responsable:** Tomás · **Prioridad:** Media · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Media · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-337) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-797).
 
-**Pruebas:** 3 unitarias en [tareas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas-api.test.ts).
+**Pruebas:** 6 unitarias en [tasks.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/tasks.service.spec.ts), [dashboard.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/dashboard.service.spec.ts).
 
 Como integrante quiero ver quién cambió el estado de cada tarea y cuándo para saber cómo se cumplen las responsabilidades.
 
@@ -219,11 +233,11 @@ Como integrante quiero ver quién cambió el estado de cada tarea y cuándo para
 
 ### HU3.6 Editar, eliminar y filtrar
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-228) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-724).
 
-**Pruebas:** 3 unitarias en [tareas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/tareas-api.test.ts).
+**Pruebas:** 5 unitarias en [tasks.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/tasks.service.spec.ts).
 
 Como integrante quiero editar, eliminar y filtrar tareas para mantener el tablero al día.
 
@@ -237,11 +251,13 @@ Como integrante quiero editar, eliminar y filtrar tareas para mantener el tabler
 
 ### HU4.1 Agregar productos
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-422) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-846).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 7 unitarias en [shopping.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [shopping.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.rules.spec.ts), [shopping.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como integrante quiero agregar productos a la lista para organizar las compras comunes.
 
@@ -253,11 +269,13 @@ Como integrante quiero agregar productos a la lista para organizar las compras c
 
 ### HU4.2 Marcar productos comprados
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-406) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-830).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 5 unitarias en [shopping.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [shopping.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.rules.spec.ts), [shopping.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como integrante quiero marcar un producto como comprado para que nadie lo compre dos veces.
 
@@ -269,11 +287,13 @@ Como integrante quiero marcar un producto como comprado para que nadie lo compre
 
 ### HU4.3 Editar y eliminar productos
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-406) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-830).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 9 unitarias en [shopping.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [shopping.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.rules.spec.ts), [shopping.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/shopping.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como integrante quiero corregir o quitar productos para mantener la lista al día.
 
@@ -287,11 +307,11 @@ Como integrante quiero corregir o quitar productos para mantener la lista al dí
 
 ### HU5.1 Gestionar recursos
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-543) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-931).
 
-**Pruebas:** 3 unitarias en [reservas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reservas-api.test.ts).
+**Pruebas:** 8 unitarias en [resources.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/resources.service.spec.ts), [reservations.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/reservations.rules.spec.ts).
 
 Como administrador quiero agregar, editar y retirar los espacios u objetos que se turnan (lavadora, sala…) para que se puedan reservar.
 
@@ -303,11 +323,11 @@ Como administrador quiero agregar, editar y retirar los espacios u objetos que s
 
 ### HU5.2 Reservar sin cruces
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-526) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-914).
 
-**Pruebas:** 4 unitarias en [reservas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reservas-api.test.ts).
+**Pruebas:** 8 unitarias en [reservations.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/reservations.service.spec.ts), [reservations.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/reservations.rules.spec.ts).
 
 Como integrante quiero reservar un recurso para un horario para usarlo sin conflictos.
 
@@ -319,11 +339,11 @@ Como integrante quiero reservar un recurso para un horario para usarlo sin confl
 
 ### HU5.3 Calendario de reservas
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-494) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-882).
 
-**Pruebas:** 3 unitarias en [reservas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reservas.test.ts).
+**Pruebas:** 8 unitarias en [reservations.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/reservations.service.spec.ts), [reservations.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/reservations.rules.spec.ts), [reservas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reservas.test.ts).
 
 Como integrante quiero ver un calendario semanal para saber qué está ocupado cada día.
 
@@ -335,11 +355,11 @@ Como integrante quiero ver un calendario semanal para saber qué está ocupado c
 
 ### HU5.4 Cancelar reserva
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-560) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-948).
 
-**Pruebas:** 3 unitarias en [reservas-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reservas-api.test.ts).
+**Pruebas:** 5 unitarias en [reservations.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/reservations.service.spec.ts).
 
 Como integrante quiero cancelar una reserva para liberar el horario.
 
@@ -353,11 +373,13 @@ Como integrante quiero cancelar una reserva para liberar el horario.
 
 ### HU6.1 Crear reportes
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-651) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1003).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 5 unitarias en [maintenance.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [maintenance.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.rules.spec.ts), [maintenance.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como integrante quiero reportar un daño para que se gestione su reparación.
 
@@ -369,11 +391,13 @@ Como integrante quiero reportar un daño para que se gestione su reparación.
 
 ### HU6.2 Filtrar y contar reportes
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-628) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-980).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 7 unitarias en [maintenance.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [maintenance.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.rules.spec.ts), [maintenance.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como integrante quiero filtrar los reportes para encontrar rápido lo que falta por resolver.
 
@@ -385,11 +409,13 @@ Como integrante quiero filtrar los reportes para encontrar rápido lo que falta 
 
 ### HU6.3 Gestionar el estado y el responsable
 
-**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-628) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-980).
 
-**Pruebas:** 3 unitarias en [gastos-compras-mantenimiento.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/gastos-compras-mantenimiento.test.ts).
+**Pruebas:** 8 unitarias en [maintenance.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.service.spec.ts).
+
+**Pruebas de la API:** Reglas, validación y rutas HTTP: [maintenance.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.rules.spec.ts), [maintenance.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/maintenance.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [shared-modules.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/shared-modules.test.ts).
 
 Como responsable o administrador quiero actualizar el estado de un reporte para seguir la reparación de principio a fin.
 
@@ -403,11 +429,13 @@ Como responsable o administrador quiero actualizar el estado de un reporte para 
 
 ### HU7.1 Bandeja de notificaciones
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-730) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1046).
 
 **Pruebas:** 6 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx).
+
+**Pruebas de NestJS:** [notifications.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/notifications.service.spec.ts).
 
 Como integrante quiero ver los avisos de mi hogar en un solo lugar para no perder lo importante.
 
@@ -420,11 +448,13 @@ Como integrante quiero ver los avisos de mi hogar en un solo lugar para no perde
 
 ### HU7.2 Preferencias de notificación
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-746) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1062).
 
 **Pruebas:** 3 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx).
+
+**Pruebas de NestJS:** [notifications.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/notifications.service.spec.ts), [security.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/security.spec.ts).
 
 Como integrante quiero elegir por qué canal recibo los avisos y con cuánta anticipación para recibirlos a mi manera.
 
@@ -436,11 +466,13 @@ Como integrante quiero elegir por qué canal recibo los avisos y con cuánta ant
 
 ### HU7.3 Recordatorios automáticos por vencimiento
 
-**Responsable:** Juan · **Prioridad:** Media · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Media · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-741) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1057).
 
 **Pruebas:** 5 unitarias en [reglas.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/reglas.test.ts).
+
+**Pruebas de NestJS:** [jobs.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/jobs.service.spec.ts), [notification-delivery.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/notification-delivery.service.spec.ts).
 
 Como integrante quiero que Roomie me recuerde lo que está por vencer para cumplir a tiempo.
 
@@ -454,11 +486,13 @@ Como integrante quiero que Roomie me recuerde lo que está por vencer para cumpl
 
 ### HU8.1 Crear votación
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel (en el ciclo 1, Tomás) · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-826) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1106).
 
-**Pruebas:** 3 unitarias en [votaciones-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/votaciones-api.test.ts).
+**Pruebas:** 6 unitarias en [polls.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.service.spec.ts).
+
+**Pruebas de la API:** Validación y rutas HTTP: [polls.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [polls.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/polls.test.ts).
 
 Como integrante quiero abrir una votación con varias opciones para decidir en grupo.
 
@@ -470,11 +504,13 @@ Como integrante quiero abrir una votación con varias opciones para decidir en g
 
 ### HU8.2 Tipo de decisión
 
-**Responsable:** Tomás · **Prioridad:** Media · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel (en el ciclo 1, Tomás) · **Prioridad:** Media · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-836) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1116).
 
-**Pruebas:** 3 unitarias en [votaciones.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/votaciones.test.ts).
+**Pruebas:** 8 unitarias en [votaciones.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/votaciones.test.ts), [polls.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.rules.spec.ts).
+
+**Pruebas de la API:** Validación y rutas HTTP: [polls.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [polls.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/polls.test.ts).
 
 Como integrante quiero elegir si se decide por mayoría simple o por unanimidad para adaptar la votación a la importancia del tema.
 
@@ -486,11 +522,13 @@ Como integrante quiero elegir si se decide por mayoría simple o por unanimidad 
 
 ### HU8.3 Votar
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel (en el ciclo 1, Tomás) · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-813) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1093).
 
-**Pruebas:** 3 unitarias en [votaciones-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/votaciones-api.test.ts).
+**Pruebas:** 7 unitarias en [polls.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.service.spec.ts), [polls.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.rules.spec.ts).
+
+**Pruebas de la API:** Validación y rutas HTTP: [polls.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [polls.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/polls.test.ts).
 
 Como integrante quiero votar, de forma anónima o pública, para expresar mi opinión.
 
@@ -502,11 +540,13 @@ Como integrante quiero votar, de forma anónima o pública, para expresar mi opi
 
 ### HU8.4 Cerrar y ver resultados
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel (en el ciclo 1, Tomás) · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-813) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1093).
 
-**Pruebas:** 3 unitarias en [votaciones-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/votaciones-api.test.ts).
+**Pruebas:** 11 unitarias en [polls.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.service.spec.ts), [polls.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.rules.spec.ts), [jobs.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/jobs.service.spec.ts).
+
+**Pruebas de la API:** Validación y rutas HTTP: [polls.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [polls.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/polls.test.ts).
 
 Como creador o administrador quiero cerrar la votación para publicar el resultado.
 
@@ -518,11 +558,13 @@ Como creador o administrador quiero cerrar la votación para publicar el resulta
 
 ### HU8.5 Historial de decisiones
 
-**Responsable:** Tomás · **Prioridad:** Media · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Miguel (en el ciclo 1, Tomás) · **Prioridad:** Media · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-850) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1130).
 
-**Pruebas:** 3 unitarias en [votaciones-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/votaciones-api.test.ts).
+**Pruebas:** 5 unitarias en [polls.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.service.spec.ts), [polls.rules.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.rules.spec.ts).
+
+**Pruebas de la API:** Validación y rutas HTTP: [polls.http.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/polls.http.spec.ts). Recorrido completo: [Roomie-Miguel.postman_collection.json](https://github.com/Jfrc72/Roomie/blob/main/postman/Roomie-Miguel.postman_collection.json) y [polls.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/polls.test.ts).
 
 Como integrante quiero consultar las votaciones cerradas para recordar qué se decidió.
 
@@ -536,11 +578,11 @@ Como integrante quiero consultar las votaciones cerradas para recordar qué se d
 
 ### HU9.1 Crear y editar el reglamento
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-915) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1159).
 
-**Pruebas:** 3 unitarias en [acuerdos-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/acuerdos-api.test.ts).
+**Pruebas:** 4 unitarias en [rules.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/rules.service.spec.ts).
 
 Como administrador quiero redactar el reglamento y publicar nuevas versiones para dejar por escrito los acuerdos.
 
@@ -552,11 +594,11 @@ Como administrador quiero redactar el reglamento y publicar nuevas versiones par
 
 ### HU9.2 Aceptación por integrante
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-906) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1150).
 
-**Pruebas:** 3 unitarias en [acuerdos-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/acuerdos-api.test.ts).
+**Pruebas:** 5 unitarias en [rules.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/rules.service.spec.ts).
 
 Como integrante quiero aceptar la versión vigente para dejar constancia de que la leí.
 
@@ -568,11 +610,11 @@ Como integrante quiero aceptar la versión vigente para dejar constancia de que 
 
 ### HU9.3 Versiones e historial de modificaciones
 
-**Responsable:** Tomás · **Prioridad:** Media · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Media · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-939) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1183).
 
-**Pruebas:** 3 unitarias en [acuerdos-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/acuerdos-api.test.ts).
+**Pruebas:** 4 unitarias en [rules.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/rules.service.spec.ts).
 
 Como integrante quiero consultar las versiones anteriores para ver cómo cambiaron los acuerdos.
 
@@ -584,11 +626,11 @@ Como integrante quiero consultar las versiones anteriores para ver cómo cambiar
 
 ### HU9.4 Reportar incumplimientos
 
-**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-944) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1188).
 
-**Pruebas:** 3 unitarias en [acuerdos-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/acuerdos-api.test.ts).
+**Pruebas:** 7 unitarias en [rule-reports.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/rule-reports.service.spec.ts).
 
 Como integrante quiero reportar que no se cumplió un acuerdo para que el hogar lo resuelva.
 
@@ -598,13 +640,13 @@ Como integrante quiero reportar que no se cumplió un acuerdo para que el hogar 
 - No se puede reportar un acuerdo que no está en el reglamento, reportarse a sí mismo ni reportar en un hogar sin reglamento.
 - Solo un administrador marca el reporte como resuelto, y quien lo hizo recibe un aviso.
 
-### HU9.5 Asistente de acuerdos con IA simulada
+### HU9.5 Asistente de acuerdos con IA
 
-**Responsable:** Tomás · **Prioridad:** Media · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Tomás · **Prioridad:** Media · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-927) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1171).
 
-**Pruebas:** 7 unitarias en [acuerdos.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/acuerdos.test.ts), [compatibilidad.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/compatibilidad.test.tsx).
+**Pruebas:** 17 unitarias en [assistant.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/assistant.service.spec.ts), [acuerdos.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/acuerdos.test.ts), [compatibilidad.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/compatibilidad.test.tsx).
 
 Como administrador quiero pedirle ideas a un asistente para redactar acuerdos más rápido y repartir mejor las tareas.
 
@@ -612,17 +654,20 @@ Como administrador quiero pedirle ideas a un asistente para redactar acuerdos m�
 
 - Ante "Somos cuatro y nadie cumple las tareas", propone una rotación semanal equitativa. Toma el número de personas del mensaje o, si no lo dice, los integrantes del hogar con sus nombres.
 - Propone cláusulas por tema (limpieza, ruido, visitas…) y, si se le pide, revisa qué temas faltan en el borrador. Las cláusulas se agregan al borrador con un botón.
-- Mientras "genera" muestra un spinner y un skeleton durante una espera simulada. La respuesta es un mock aislado en `src/lib/assistant.ts`, que en el ciclo 2 se reemplazará por un modelo real.
+- Con `ANTHROPIC_API_KEY` en el servidor, NestJS consulta a Claude con la petición, el borrador y los nombres de los integrantes, y revisa la respuesta antes de mostrarla. Sin clave responde el asistente simulado de `src/lib/assistant.ts`. Una etiqueta indica cuál se está usando.
+- Mientras genera muestra un spinner y un skeleton. Solo los administradores consultan, con un límite de 10 consultas cada 10 minutos; si el proveedor falla, se muestra el error y un botón para reintentar.
 
 ## Funcionalidad 10: Cuentas, sesión y perfil
 
 ### HU10.1 Registro e inicio de sesión
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 5 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-1174) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1302).
 
 **Pruebas:** 5 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx).
+
+**Pruebas de NestJS:** [auth.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/auth.service.spec.ts), [security.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/security.spec.ts).
 
 Como persona quiero crear una cuenta e iniciar sesión para acceder a mi hogar desde cualquier dispositivo.
 
@@ -634,11 +679,13 @@ Como persona quiero crear una cuenta e iniciar sesión para acceder a mi hogar d
 
 ### HU10.2 Cerrar sesión
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-1035) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1243).
 
-**Pruebas:** 3 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx), [sesion-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/sesion-api.test.ts).
+**Pruebas:** 4 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx), [sesion-api.test.ts](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/sesion-api.test.ts).
+
+**Pruebas de NestJS:** [auth.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/auth.service.spec.ts).
 
 Como persona quiero cerrar sesión para proteger mi cuenta en un equipo compartido.
 
@@ -649,11 +696,13 @@ Como persona quiero cerrar sesión para proteger mi cuenta en un equipo comparti
 
 ### HU10.3 Perfil y contraseña
 
-**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1.
+**Responsable:** Juan · **Prioridad:** Alta · **Estimación:** 3 puntos · **Estado:** Implementada en ciclo 1 y migrada a NestJS en ciclo 2.
 
 **Mockups:** [Escritorio](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=46-1009) · [Móvil](https://www.figma.com/design/GpdXoSW60Fl4XQiXOhsmvz/Roomie?node-id=47-1217).
 
 **Pruebas:** 3 unitarias en [funcionalidades.test.tsx](https://github.com/Jfrc72/Roomie/blob/main/tests/unit/funcionalidades.test.tsx).
+
+**Pruebas de NestJS:** [auth.service.spec.ts](https://github.com/Jfrc72/Roomie/blob/main/backend/test/auth.service.spec.ts).
 
 Como persona quiero editar mi nombre y cambiar mi contraseña para mantener mi cuenta al día.
 
@@ -664,52 +713,54 @@ Como persona quiero editar mi nombre y cambiar mi contraseña para mantener mi c
 - Al cambiar la contraseña se cierran las demás sesiones abiertas.
 - Cerrar la cuenta exige contraseña y confirmación. Si la persona es el único administrador de un hogar disponible, debe asignar otro o archivar ese hogar. La cuenta se desactiva, su nombre y correo se sustituyen y el historial compartido conserva sus referencias.
 
+En el ciclo 2, votaciones pasó de Tomás a Miguel para equilibrar el trabajo; cada historia de Votaciones indica entre paréntesis quién la hizo en el ciclo 1.
+
 ## Pruebas por historia
 
-`npm run test:hu` ejecuta las unitarias y comprueba que cada historia tenga al menos tres aprobadas. El comando muestra los casos asociados a cada historia y las pruebas adicionales de hooks, formatos, idiomas y accesibilidad.
+`npm run test:hu` ejecuta las unitarias de Vitest (pantallas, hooks, formatos e idiomas) y las de Jest (módulos de NestJS) y comprueba que cada historia tenga al menos tres aprobadas. Cada prueba cuenta para la historia cuyo código `HU#.#` aparece en su nombre. El comando muestra los casos asociados a cada historia y las pruebas adicionales de hooks, formatos, idiomas y accesibilidad.
 
-Los archivos están en `tests/unit/`. Las pruebas de servidor usan consultas y sesiones simuladas, pero ejecutan las reglas reales. No necesitan una base de datos ni la aplicación abierta.
+Los archivos de Vitest están en `tests/unit/` y los de Jest en `backend/test/`. Las pruebas de servidor usan repositorios y sesiones simulados, pero ejecutan las reglas reales. No necesitan una base de datos, la aplicación abierta ni una clave de IA.
 
 Las pruebas de integración necesitan la aplicación abierta. Las E2E la inician si hace falta. Se cuentan aparte de las unitarias. GitHub Actions también ejecuta ambas contra la aplicación en Docker.
 
-| HU     | Casos aprobados | Archivos unitarios                               |
-| ------ | --------------: | ------------------------------------------------ |
-| HU1.1  |               3 | `funcionalidades.test.tsx`                       |
-| HU1.2  |               9 | `funcionalidades.test.tsx`, `reglas.test.ts`     |
-| HU1.3  |               4 | `funcionalidades.test.tsx`, `reglas.test.ts`     |
-| HU1.4  |               3 | `funcionalidades.test.tsx`, `reglas.test.ts`     |
-| HU2.1  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU2.2  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU2.3  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU3.1  |               3 | `tareas-api.test.ts`                             |
-| HU3.2  |               3 | `tareas-api.test.ts`                             |
-| HU3.3  |               3 | `tareas-api.test.ts`, `tareas.test.ts`           |
-| HU3.4  |               3 | `tareas-api.test.ts`, `tareas.test.ts`           |
-| HU3.5  |               3 | `tareas-api.test.ts`                             |
-| HU3.6  |               3 | `tareas-api.test.ts`                             |
-| HU4.1  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU4.2  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU4.3  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU5.1  |               3 | `reservas-api.test.ts`                           |
-| HU5.2  |               4 | `reservas-api.test.ts`                           |
-| HU5.3  |               3 | `reservas.test.ts`                               |
-| HU5.4  |               3 | `reservas-api.test.ts`                           |
-| HU6.1  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU6.2  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU6.3  |               3 | `gastos-compras-mantenimiento.test.ts`           |
-| HU7.1  |               6 | `funcionalidades.test.tsx`                       |
-| HU7.2  |               3 | `funcionalidades.test.tsx`                       |
-| HU7.3  |               5 | `reglas.test.ts`                                 |
-| HU8.1  |               3 | `votaciones-api.test.ts`                         |
-| HU8.2  |               3 | `votaciones.test.ts`                             |
-| HU8.3  |               3 | `votaciones-api.test.ts`                         |
-| HU8.4  |               3 | `votaciones-api.test.ts`                         |
-| HU8.5  |               3 | `votaciones-api.test.ts`                         |
-| HU9.1  |               3 | `acuerdos-api.test.ts`                           |
-| HU9.2  |               3 | `acuerdos-api.test.ts`                           |
-| HU9.3  |               3 | `acuerdos-api.test.ts`                           |
-| HU9.4  |               3 | `acuerdos-api.test.ts`                           |
-| HU9.5  |               7 | `acuerdos.test.ts`, `compatibilidad.test.tsx`    |
-| HU10.1 |               5 | `funcionalidades.test.tsx`                       |
-| HU10.2 |               3 | `funcionalidades.test.tsx`, `sesion-api.test.ts` |
-| HU10.3 |               3 | `funcionalidades.test.tsx`                       |
+| HU     | Casos aprobados | Archivos unitarios                                                                                         |
+| ------ | --------------: | ---------------------------------------------------------------------------------------------------------- |
+| HU1.1  |              14 | `funcionalidades.test.tsx`, `homes.service.spec.ts`, `home-access.service.spec.ts`                         |
+| HU1.2  |              25 | `funcionalidades.test.tsx`, `reglas.test.ts`, `invitations.service.spec.ts`                                |
+| HU1.3  |               9 | `funcionalidades.test.tsx`, `reglas.test.ts`, `memberships.service.spec.ts`                                |
+| HU1.4  |              11 | `funcionalidades.test.tsx`, `reglas.test.ts`, `memberships.service.spec.ts`, `home-access.service.spec.ts` |
+| HU2.1  |               7 | `expenses.service.spec.ts`                                                                                 |
+| HU2.2  |              10 | `expenses.service.spec.ts`                                                                                 |
+| HU2.3  |              10 | `expenses.service.spec.ts`                                                                                 |
+| HU3.1  |               3 | `tasks.service.spec.ts`                                                                                    |
+| HU3.2  |               4 | `tasks.service.spec.ts`                                                                                    |
+| HU3.3  |               6 | `tareas.test.ts`, `tasks.service.spec.ts`, `tasks.rules.spec.ts`                                           |
+| HU3.4  |               7 | `tareas.test.ts`, `tasks.service.spec.ts`, `tasks.rules.spec.ts`                                           |
+| HU3.5  |               6 | `tasks.service.spec.ts`, `dashboard.service.spec.ts`                                                       |
+| HU3.6  |               5 | `tasks.service.spec.ts`                                                                                    |
+| HU4.1  |               7 | `shopping.service.spec.ts`                                                                                 |
+| HU4.2  |               5 | `shopping.service.spec.ts`                                                                                 |
+| HU4.3  |               9 | `shopping.service.spec.ts`                                                                                 |
+| HU5.1  |               8 | `resources.service.spec.ts`, `reservations.rules.spec.ts`                                                  |
+| HU5.2  |               8 | `reservations.service.spec.ts`, `reservations.rules.spec.ts`                                               |
+| HU5.3  |               8 | `reservas.test.ts`, `reservations.service.spec.ts`, `reservations.rules.spec.ts`                           |
+| HU5.4  |               5 | `reservations.service.spec.ts`                                                                             |
+| HU6.1  |               5 | `maintenance.service.spec.ts`                                                                              |
+| HU6.2  |               7 | `maintenance.service.spec.ts`                                                                              |
+| HU6.3  |               8 | `maintenance.service.spec.ts`                                                                              |
+| HU7.1  |              13 | `funcionalidades.test.tsx`, `notifications.service.spec.ts`                                                |
+| HU7.2  |              12 | `funcionalidades.test.tsx`, `notifications.service.spec.ts`                                                |
+| HU7.3  |              29 | `reglas.test.ts`, `jobs.service.spec.ts`, `notifications.service.spec.ts`                                  |
+| HU8.1  |               6 | `polls.service.spec.ts`                                                                                    |
+| HU8.2  |               8 | `votaciones.test.ts`, `polls.rules.spec.ts`                                                                |
+| HU8.3  |               7 | `polls.service.spec.ts`, `polls.rules.spec.ts`                                                             |
+| HU8.4  |              11 | `jobs.service.spec.ts`, `polls.service.spec.ts`, `polls.rules.spec.ts`                                     |
+| HU8.5  |               5 | `polls.service.spec.ts`, `polls.rules.spec.ts`                                                             |
+| HU9.1  |               4 | `rules.service.spec.ts`                                                                                    |
+| HU9.2  |               5 | `rules.service.spec.ts`                                                                                    |
+| HU9.3  |               4 | `rules.service.spec.ts`                                                                                    |
+| HU9.4  |               7 | `rule-reports.service.spec.ts`                                                                             |
+| HU9.5  |              17 | `acuerdos.test.ts`, `compatibilidad.test.tsx`, `assistant.service.spec.ts`                                 |
+| HU10.1 |              14 | `funcionalidades.test.tsx`, `auth.service.spec.ts`                                                         |
+| HU10.2 |               6 | `funcionalidades.test.tsx`, `sesion-api.test.ts`, `auth.service.spec.ts`                                   |
+| HU10.3 |              12 | `funcionalidades.test.tsx`, `auth.service.spec.ts`, `home-access.service.spec.ts`                          |

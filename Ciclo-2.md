@@ -1,16 +1,18 @@
 # Ciclo 2
 
-En este ciclo mantenemos las pantallas de Next.js y pasamos la API a NestJS por módulos. Seguimos usando las tablas de PostgreSQL del ciclo 1.
+En este ciclo mantenemos las pantallas de Next.js y pasamos toda la API a NestJS por módulos. Seguimos usando las tablas de PostgreSQL del ciclo 1.
 
 ## Qué hay en main
 
 | Integrante | Parte | Estado |
 | --- | --- | --- |
 | Juan | Cuentas, sesiones, apartamentos, integrantes, permisos, Inicio y avisos | Implementado en NestJS |
-| Miguel | Gastos, pagos, compras, mantenimiento y votaciones | Pendiente de integrar a NestJS en `main` |
-| Tomás | Tareas, reservas, acuerdos, asistente y revisión de Docker | Pendiente de integrar a NestJS en `main` |
+| Miguel | Gastos, pagos, compras, mantenimiento y votaciones | Implementado en NestJS |
+| Tomás | Tareas, reservas, acuerdos y asistente con IA | Implementado en NestJS |
 
-Las pantallas de los módulos pendientes siguen usando la API de Next.js. Cuando se integren, hay que conectar Inicio a los servicios de resumen y el proceso de cierre de votaciones a `PollsService`. También queda revisar JWT según lo visto en clase y crear el release `V2.0-Final` al terminar.
+Con los módulos de los tres en `main`, la API completa está en NestJS: Next.js solo revisa el origen de cada solicitud y la reenvía. Inicio reúne el resumen de gastos, compras, mantenimiento, tareas y reservas, y el proceso de fondo cierra las votaciones vencidas cada 15 segundos. Swagger documenta las 65 operaciones.
+
+Queda pendiente adaptar la autenticación a JWT según lo visto en clase, probar el asistente con una clave real de Anthropic y crear el release `V2.0-Final` cuando el equipo lo apruebe.
 
 ## Documentación
 
@@ -18,4 +20,4 @@ Las pantallas de los módulos pendientes siguen usando la API de Next.js. Cuando
 - [Pruebas del ciclo 2](https://github.com/Jfrc72/Roomie/wiki/Ciclo-2-Pruebas)
 - [Retrospectivas](https://github.com/Jfrc72/Roomie/wiki/Ciclo-2-Retrospectivas)
 - [Historias de usuario](https://github.com/Jfrc72/Roomie/wiki/Historias-de-usuario) y [diseño](https://github.com/Jfrc72/Roomie/wiki/Diseno)
-- [Guía para integrar los módulos](https://github.com/Jfrc72/Roomie/blob/main/docs/CICLO-2.md#para-miguel-y-tomás)
+- [Guía para agregar un módulo](https://github.com/Jfrc72/Roomie/blob/main/docs/CICLO-2.md#para-agregar-un-módulo)
