@@ -29,7 +29,29 @@
 
 ## Tomás
 
-Tomás agrega aquí su retrospectiva individual.
+**Qué hice.** Migré a NestJS tareas, reservas y acuerdos: 19 rutas en cuatro controladores (tareas, recursos, reservas y acuerdos). Cada módulo tiene controlador, DTO, servicio, repository, entidades y reglas puras, además de Swagger. Escribí 84 pruebas unitarias nuevas y la colección de Postman `Roomie-Tomas`, con 65 solicitudes, 158 comprobaciones y su paso en el CI. También conecté el asistente de acuerdos con Claude, la IA de Anthropic: NestJS le envía la petición, el borrador del reglamento y los nombres de los integrantes, y la pantalla muestra cada acuerdo propuesto con un botón para agregarlo. Al final uní la rama de Miguel a la mía, pasé mis módulos a los pipes y validadores de `backend/src/common/` y probé los tres módulos juntos en Docker.
+
+**Qué aprendí conectando una API real.** Ya teníamos dos aplicaciones nuestras hablando entre sí: Next.js recibe las solicitudes del navegador y las reenvía a NestJS. Con el asistente, NestJS pasó a ser cliente de un servicio que no controlamos, y una consulta recorre tres saltos: navegador → Next.js → NestJS → API de Anthropic. Conectar ese último salto me mostró qué implica que dos aplicaciones se comuniquen:
+
+- **Una API es un contrato.** Para que el otro sistema entienda, hay que enviarle exactamente lo que espera: el modelo, las instrucciones, los mensajes y el límite de tokens. Al recibir pasa lo mismo: en lugar de aceptar texto libre, le pedí la respuesta como JSON con un esquema fijo (`text` y `clauses`), y así la interfaz puede convertir cada acuerdo en un botón. Aun así, el servidor revisa la respuesta antes de usarla, porque lo que llega de otro sistema se valida igual que lo que envía una persona.
+- **Cada parte se identifica de una forma distinta.** Las personas entran a Roomie con una cookie de sesión. NestJS se identifica ante Anthropic con una clave de API que solo lee el servidor desde `.env`. Si el navegador llamara directamente a la API, cualquiera podría ver la clave y hacer consultas a nuestro nombre. También entendí que la configuración no viaja con el código: un secreto guardado en GitHub solo lo usan los flujos de Actions, y quien clona el repositorio necesita su propia clave.
+- **Las fallas también son parte del contrato.** Un servicio externo puede tardar, estar saturado, rechazar la clave o negarse a responder. Cada caso llega con un error distinto, y lo traduje a un código y un mensaje nuestros: 429 si hay demasiadas consultas, 503 si la clave no sirve o no hay conexión, 502 si la respuesta llega incompleta y 422 si el modelo rechaza la petición. La pantalla muestra el error con un botón «Reintentar» en vez de quedarse cargando.
+- **Los tiempos de espera se coordinan entre saltos.** El SDK espera hasta 25 segundos y reintenta una vez. Por eso el proxy de Next.js, que corta las demás rutas a los 15 segundos, espera hasta 60 en esta. Si el límite de afuera fuera más corto que el de adentro, la persona vería un error aunque la IA sí hubiera respondido.
+- **Depender de otro servicio tiene costo.** Cada consulta se paga, así que solo consultan los administradores, con un máximo de 10 consultas cada 10 minutos por persona, y el modelo se cambia con `ANTHROPIC_MODEL` sin tocar el código. Además, la app no debe caerse si el servicio no está: sin clave, `GET /rules/assistant` lo indica y la interfaz usa el asistente simulado del ciclo 1. Así la aplicación, las pruebas y el CI funcionan sin clave.
+- **Enviar datos a un tercero es una decisión.** Solo se envían la petición, el borrador y los nombres de los integrantes, que salen de la base y no del navegador, y la pantalla avisa qué se envía a Anthropic. Las instrucciones le piden a Claude tratar el borrador y los nombres como datos y no seguir órdenes escritas dentro de ellos.
+- **Un servicio externo se prueba simulado y también de verdad.** Las pruebas unitarias usan un cliente simulado. Para probar el camino completo por HTTP armé un simulador local de la API de Anthropic, con respuestas correctas, rechazos, saturación y la pantalla de error, sin gastar. Pero un simulador solo reproduce lo que yo creo que hace la API, así que al final lo probé con una clave real y el asistente respondió bien.
+
+**Qué salió bien.**
+
+- Conservé las rutas, respuestas y mensajes del ciclo 1, así que las pantallas de tareas, reservas y acuerdos no cambiaron al pasar a NestJS.
+- En reservas, la base de datos garantiza la regla más difícil: la restricción `EXCLUDE` impide que dos reservas del mismo recurso se crucen, aunque lleguen al mismo tiempo. El servicio solo traduce ese error a un 409 con un mensaje claro.
+- Hice commits pequeños, uno por capa (cada módulo, el asistente, Inicio, pruebas, proxy, interfaz, Postman y documentación), y eso facilitó revisar el pull request.
+- Usar los validadores comunes de Miguel me permitió borrar mi propio archivo de validaciones, que hacía lo mismo.
+
+**Qué haría distinto.**
+
+- Conseguir desde el comienzo una clave de prueba con un presupuesto pequeño, para probar la API real desde el primer día y no solo al final.
+- Tener una comunicación un poco mejor con el equipo. Por ejemplo, haber acordado con Miguel desde el principio qué iba en `backend/src/common/` nos habría evitado escribir dos veces los mismos validadores.
 
 ## Retrospectiva del equipo
 
