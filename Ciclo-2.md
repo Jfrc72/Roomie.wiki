@@ -12,7 +12,7 @@ En este ciclo mantenemos las pantallas de Next.js y pasamos toda la API a NestJS
 
 Con los módulos de los tres en `main`, la API completa está en NestJS: Next.js solo revisa el origen de cada solicitud y la reenvía. Inicio reúne el resumen de gastos, compras, mantenimiento, tareas y reservas, y el proceso de fondo cierra las votaciones vencidas cada 15 segundos. Swagger documenta las 65 operaciones.
 
-Queda pendiente adaptar la autenticación a JWT según lo visto en clase, probar el asistente con una clave real de Anthropic y crear el release `V2.0-Final` cuando el equipo lo apruebe.
+El asistente ya se probó con una clave real de Anthropic. Queda pendiente adaptar la autenticación a JWT según lo visto en clase y crear el release `V2.0-Final` cuando el equipo lo apruebe.
 
 ## Documentación
 

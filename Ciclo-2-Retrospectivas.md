@@ -68,7 +68,7 @@
 
 - Integramos tarde. Los commits de los módulos de Tomás son del 22 de noviembre y los tres módulos se juntaron el 26. La wiki del 25 de noviembre decía que los de Miguel y Tomás estaban pendientes y quedó desfasada hasta que la regeneramos al final.
 - Mantener la documentación en dos lugares, `docs/` y la wiki, generó diferencias. Ahora la wiki se genera a partir de `docs/`, convirtiendo los enlaces relativos en absolutos.
-- Quedaron pendientes cosas que vimos en clase, como JWT y el middleware de acceso, y probar el asistente con una clave real de Anthropic.
+- Quedaron pendientes cosas que vimos en clase, como JWT y el middleware de acceso, y el asistente se probó con una clave real de Anthropic recién al final.
 
 **Qué haremos en el próximo ciclo.**
 

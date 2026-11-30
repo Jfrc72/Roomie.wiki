@@ -24,6 +24,6 @@ Hay una colección por integrante en [postman/](https://github.com/Jfrc72/Roomie
 
 La colección de Miguel se ejecutó primero contra la API anterior y pasó todo salvo los casos del contrato nuevo (campos opcionales y documentación OpenAPI). Eso comprobó que NestJS conserva el comportamiento que ya usaban las pantallas.
 
-La colección de Tomás no envía consultas a la IA real: el camino con IA se probó con un simulador local de la API de Anthropic y falta probarlo con una clave real.
+La colección de Tomás no envía consultas a la IA real, porque el CI corre sin clave. El camino con IA se probó con un simulador local de la API de Anthropic y después con una clave real.
 
 Para ver los pasos y la configuración de las demás pruebas, consultar [PRUEBAS.md](https://github.com/Jfrc72/Roomie/blob/main/docs/PRUEBAS.md).
