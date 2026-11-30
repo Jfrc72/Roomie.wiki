@@ -17,6 +17,16 @@ Las rutas empiezan por `/api`. Con Roomie abierto, Swagger está en [localhost:3
 
 En Acuerdos, el asistente consulta a Claude a través de NestJS. La clave de la API se guarda en `ANTHROPIC_API_KEY` dentro de `.env`, solo la lee el servidor y el navegador nunca la recibe. Sin clave responde el asistente simulado. Solo los administradores pueden consultarlo, con un máximo de 10 consultas cada 10 minutos por persona. Los pasos están en [Despliegue](https://github.com/Jfrc72/Roomie/wiki/Despliegue).
 
+### Prueba con una clave real
+
+Con `ANTHROPIC_API_KEY` configurada, la etiqueta del asistente cambia a «IA con Claude». Le pedimos acuerdos para un apartamento de cuatro personas en el que una trabaja de noche, otra es alérgica y hay un gato. Respondió con una explicación y acuerdos adaptados a ese caso: horario de silencio en la mañana, dónde puede estar el gato, quién limpia la arena y una rotación semanal de limpieza. El asistente simulado no puede dar esa respuesta, porque solo reconoce palabras clave y devuelve textos fijos.
+
+![Respuesta del asistente con una clave real](https://raw.githubusercontent.com/wiki/Jfrc72/Roomie/images/asistente-ia-respuesta.png)
+
+Cada acuerdo tiene un botón «Agregar al borrador». Al usarlo, el acuerdo pasa al texto del reglamento y el botón cambia a «En el borrador».
+
+![Acuerdo propuesto por la IA agregado al borrador](https://raw.githubusercontent.com/wiki/Jfrc72/Roomie/images/asistente-ia-borrador.png)
+
 ## Cómo correrlo con Docker
 
 1. Abrir Docker. Si todavía no existe `.env`, copiarlo con `cp .env.example .env`.
